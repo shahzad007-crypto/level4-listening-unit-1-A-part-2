@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science of Shopping - Interactive Worksheet (Part 2)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f3f4f6;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+        .paper {
+            max-width: 850px;
+            margin: 2rem auto;
+            background: white;
+            padding: 2.5rem;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            border-radius: 4px;
+        }
+        .header-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 1.5rem;
+        }
+        .header-table td, .header-table th {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        .input-underline {
+            border: none;
+            border-bottom: 1px solid #94a3b8;
+            outline: none;
+            padding: 0 5px;
+            background: transparent;
+            transition: border-color 0.2s;
+        }
+        .input-underline:focus {
+            border-bottom: 2px solid #1e40af;
+        }
+        .question-section {
+            margin-bottom: 2rem;
+        }
+        .worksheet-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.875rem;
+        }
+        .worksheet-table th, .worksheet-table td {
+            border: 1px solid black;
+            padding: 12px;
+            vertical-align: top;
+        }
+        .worksheet-table th {
+            background-color: #f8fafc;
+        }
+        @media print {
+            body { background: white; }
+            .paper { box-shadow: none; margin: 0; padding: 1rem; width: 100%; max-width: none; }
+            .no-print { display: none; }
+            .input-underline { border-bottom: 1px solid black; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="paper">
+    <!-- Main Header -->
+    <div class="text-center mb-4">
+        <h1 class="text-xl font-bold uppercase">PREPARATORY STUDIES CENTER</h1>
+        <h2 class="text-lg font-bold">General English 3</h2>
+    </div>
+
+    <!-- Info Table -->
+    <table class="header-table text-sm">
+        <tr>
+            <th class="w-1/4">Learning Outcome(s)</th>
+            <td colspan="3">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11</td>
+        </tr>
+        <tr>
+            <th class="w-1/4">Name</th>
+            <td class="w-1/2"><input type="text" class="w-full outline-none"></td>
+            <th class="w-1/12 text-center">Group:</th>
+            <td><input type="text" class="w-full outline-none"></td>
+            <th class="w-1/12 text-center">Date:</th>
+            <td><input type="text" class="w-full outline-none"></td>
+        </tr>
+    </table>
+
+    <div class="text-center font-bold mb-6 underline">
+        Unit 1 - Science of Shopping
+    </div>
+
+    <!-- Section 3: Table Completion (Track 1.5) Only -->
+    <div class="question-section">
+        <h3 class="font-bold mb-2">Complete the table below. Write <span class="underline">NO MORE THAN ONE WORD</span>. (Track 1.5) Part 2</h3>
+        
+        <table class="worksheet-table">
+            <thead>
+                <tr>
+                    <th class="w-1/4">Aspect Discussed</th>
+                    <th class="w-1/2">Details from the Conversation</th>
+                    <th class="w-1/4">Outcome or Advice</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2" class="font-bold">Impact of Sales</td>
+                    <td>This can lead to 11. <input type="text" class="input-underline w-full mt-1" placeholder="..."> shopping behavior.</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Decisions are made based on 12. <input type="text" class="input-underline w-full mt-1" placeholder="...">.</td>
+                    <td>Purchasing items, they do not 13. <input type="text" class="input-underline w-full mt-1" placeholder="...">.</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">Marketing Tactics</td>
+                    <td>Products are sold to enhance how people look or 14. <input type="text" class="input-underline w-full mt-1" placeholder="...">.</td>
+                    <td class="bg-gray-50 italic text-gray-500">(Not Applicable)</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">Consumer Tip (Health)</td>
+                    <td>For fatigue, prioritize 15. <input type="text" class="input-underline w-full mt-1" placeholder="..."> over products.</td>
+                    <td class="bg-gray-50 italic text-gray-500">(Not Applicable)</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">Consumer Tip (State)</td>
+                    <td>Do not shop when 16. <input type="text" class="input-underline w-full mt-1 text-center" placeholder="..."> or sad.</td>
+                    <td class="bg-gray-50 italic text-gray-500">(Not Applicable)</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">Online Shopping</td>
+                    <td>Leads to purchases that they later 17. <input type="text" class="input-underline w-full mt-1 text-center" placeholder="...">.</td>
+                    <td class="bg-gray-50 italic text-gray-500">(Not Applicable)</td>
+                </tr>
+                <tr>
+                    <td rowspan="2" class="font-bold">Online Safety Tip</td>
+                    <td rowspan="2">Remove your credit card information from the 18. <input type="text" class="input-underline w-full mt-1 text-center" placeholder="..."> after buying.</td>
+                    <td>This makes online shopping 19. <input type="text" class="input-underline w-full mt-1 text-center" placeholder="...">.</td>
+                </tr>
+                <tr>
+                    <td>It gives time to 20. <input type="text" class="input-underline w-full mt-1 text-center" placeholder="..."> before buying.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Footer Tag -->
+    <div class="mt-8 text-[10px] text-gray-500 italic border-t pt-2">
+        UTAS_PSC_GFP-English_GE3_Listening Supplementary Material_S1_2025-2026_ Shikha _ Reviewed by JAC
+    </div>
+
+    <!-- Actions -->
+    <div class="no-print mt-10 flex justify-center space-x-4">
+        <button onclick="window.print()" class="bg-blue-900 text-white px-8 py-2 rounded font-semibold hover:bg-blue-800 shadow-lg transition">Print / Save PDF</button>
+        <button onclick="resetAnswers()" class="bg-gray-100 text-gray-700 px-8 py-2 rounded font-semibold border hover:bg-gray-200 transition">Clear All Answers</button>
+    </div>
+</div>
+
+<script>
+    function resetAnswers() {
+        if(confirm('Are you sure you want to clear all your answers?')) {
+            document.querySelectorAll('input').forEach(input => input.value = '');
+        }
+    }
+</script>
+
+</body>
+</html>
